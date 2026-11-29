@@ -1,0 +1,62 @@
+/* ============================================================
+   الرغبة — THE DESIRE · design tokens
+   A cinematic, editorial museum identity.
+   ============================================================ */
+
+:root {
+  /* ---- palette ---- */
+  --ink: #0a0a0a;
+  --ink-2: #111210;
+  --ink-3: #151613;
+  --ink-4: #1c1d19;
+  --ivory: #f2eee6;
+  --ivory-dim: #ded9cf;
+  --gold: #c9a862;
+  --gold-pale: #e0c795;
+  --gold-deep: #8f763f;
+  --muted: #aaa49a;
+  --muted-deep: #7d786f;
+  --line: rgba(242, 238, 230, 0.12);
+  --line-soft: rgba(242, 238, 230, 0.07);
+  --line-strong: rgba(242, 238, 230, 0.28);
+  --gold-a12: rgba(201, 168, 98, 0.12);
+  --gold-a20: rgba(201, 168, 98, 0.2);
+  --gold-a35: rgba(201, 168, 98, 0.35);
+  --ink-a70: rgba(10, 10, 10, 0.7);
+  --ink-a88: rgba(10, 10, 10, 0.88);
+
+  /* ---- type ---- */
+  --font-display: "Amiri", "Times New Roman", serif;
+  --font-body: "IBM Plex Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --font-latin: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+
+  --text-caption: clamp(0.78rem, 0.74rem + 0.16vw, 0.88rem);
+  --text-meta: clamp(0.82rem, 0.78rem + 0.18vw, 0.92rem);
+  --text-body: clamp(1.02rem, 0.96rem + 0.28vw, 1.16rem);
+  --text-lead: clamp(1.2rem, 1.08rem + 0.6vw, 1.55rem);
+  --text-h3: clamp(1.35rem, 1.18rem + 0.8vw, 1.8rem);
+  --text-h2: clamp(1.9rem, 1.55rem + 1.6vw, 2.9rem);
+  --text-h1: clamp(2.5rem, 1.8rem + 3.2vw, 4.4rem);
+  --text-display: clamp(3.4rem, 2rem + 7vw, 8.5rem);
+  --text-mega: clamp(5rem, 2rem + 16vw, 17rem);
+
+  --leading-body: 1.95;
+  --leading-display: 1.28;
+  --tracking-ar: 0;
+  --tracking-latin: 0.16em;
+
+  /* ---- layout ---- */
+  --shell: 1480px;
+  --shell-narrow: 900px;
+  --gutter: clamp(1.25rem, 0.6rem + 3.2vw, 5rem);
+  --section-y: clamp(4.5rem, 2.5rem + 8vw, 10rem);
+  --header-h: 82px;
+  --gap: clamp(1.25rem, 0.8rem + 1.6vw, 2.5rem);
+
+  /* ---- motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 200ms;
+  --dur: 420ms;
+  --dur-slow: 900ms;
+}
